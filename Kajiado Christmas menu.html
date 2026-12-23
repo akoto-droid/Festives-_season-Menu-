@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kajiado Christmas menu</title>
+<meta name="claude:search" content="A family Christmas menu for 22 to 27 December 2026 in Kajiado. Tap one of six illustrated plates to open that day's brunch and dinner, with the ingredients of each dish. Deep green, burgundy and gold, like a printed holiday menu or an advent calendar.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Crimson+Pro:ital,wght@0,400;0,600;1,400&display=swap">
+<style>
+:root{color-scheme:light;--green:#1f4631;--deep:#163524;--cream:#f8f1df;--ink:#1c3427;--red:#75182b;--gold:#d9b35f;--brass:#80601a}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--green);color:var(--cream);font:18px/1.45 "Crimson Pro",Georgia,serif;overflow-x:clip}
+h1,h2,h3{font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;line-height:1.05;margin:0;text-wrap:balance}
+p{margin:0}button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+
+<style>
+header{position:relative;text-align:center;padding:36px 16px 22px;overflow:hidden}
+header h1{font-size:clamp(36px,7vw,52px)}
+header p{margin-top:8px;color:var(--gold);font-size:19px}
+.sprig{position:absolute;top:-8px;width:clamp(84px,17vw,190px);height:auto;pointer-events:none}
+.l{left:-8px}.r{right:-8px;transform:scaleX(-1)}
+#now{position:relative;margin-top:16px;min-height:48px;padding:8px 24px;border:0;border-radius:24px;background:var(--gold);color:#23301c;font-weight:600}
+@media(max-width:480px){header{padding-top:62px}}
+</style>
+<header>
+<svg class="sprig l" viewBox="0 0 200 170" aria-hidden="true"><g id="sp"></g></svg>
+<svg class="sprig r" viewBox="0 0 200 170" aria-hidden="true"><use href="#sp"/></svg>
+<h1>Christmas at the Table in Kajiado</h1>
+<p>22nd to 27th December 2026. Tap a day to see its menu.</p>
+<button id="now" hidden>Open today’s menu</button>
+</header>
+
+<style>
+#days{max-width:1080px;margin:auto;padding:6px 16px 44px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+#days button{display:flex;flex-direction:column;align-items:center;justify-content:flex-start;position:relative;border:0;padding:16px 12px 20px;background:var(--cream);color:var(--ink);border-radius:180px 180px 10px 10px;text-align:center;box-shadow:inset 0 0 0 6px var(--cream),inset 0 0 0 7px #c39c48;transition:transform .2s}
+#days button:hover{transform:translateY(-5px)}
+#days svg{display:block;width:88%;margin:14px auto 10px}
+#days b{display:block;font-size:17px;color:var(--red)}
+#days strong{display:block;font:600 clamp(23px,3.4vw,30px)/1.05 "Cormorant Garamond",Georgia,serif;margin:2px 0 6px}
+#days small{display:block;font-size:16px;line-height:1.25}
+#days .xmas{background:var(--red);color:var(--cream);box-shadow:inset 0 0 0 6px var(--red),inset 0 0 0 7px var(--gold)}
+#days .xmas b{color:var(--gold)}
+#days .today::after{content:"Today";position:absolute;top:10px;left:50%;transform:translateX(-50%);background:var(--gold);color:#23301c;font-weight:600;font-size:16px;padding:2px 16px;border-radius:14px}
+@media(max-width:560px){#days{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}}
+</style>
+<main id="days">
+<button data-d="tue-22"><svg viewBox="0 0 200 200" aria-hidden="true"></svg><b>Tuesday 22</b><strong>Gathering In</strong><small>Chicken stew and rice</small></button>
+<button data-d="wed-23"><svg viewBox="0 0 200 200" aria-hidden="true"></svg><b>Wednesday 23</b><strong>Under the Acacia</strong><small>Coconut fish curry and ugali</small></button>
+<button data-d="thu-24"><svg viewBox="0 0 200 200" aria-hidden="true"></svg><b>Thursday 24</b><strong>Christmas Eve</strong><small>Garlic and rosemary lamb</small></button>
+<button data-d="fri-25" class="xmas"><svg viewBox="0 0 200 200" aria-hidden="true"></svg><b>Friday 25</b><strong>Christmas Day</strong><small>Slow-cooked mutton biryani</small></button>
+<button data-d="sat-26"><svg viewBox="0 0 200 200" aria-hidden="true"></svg><b>Saturday 26</b><strong>Boxing Day</strong><small>Beef stew and chapatis</small></button>
+<button data-d="sun-27"><svg viewBox="0 0 200 200" aria-hidden="true"></svg><b>Sunday 27</b><strong>Farewell Sunday</strong><small>Beef pilau and chicken stew</small></button>
+</main>
+
+<style>
+footer{background:var(--red);text-align:center;padding:40px 20px 48px}
+footer h2{font-size:36px;margin-bottom:12px}
+footer p{max-width:34em;margin:0 auto 8px}
+footer .al{color:#f0cf86;font-weight:600;margin-top:18px}
+</style>
+<footer>
+<h2>Merry Christmas and a Blessed New Year</h2>
+<p>Bless the hands that cooked, the voices that sang, and the family that gathered.</p>
+<p class="al">Please tell us of any allergies or dietary needs in advance.</p>
+</footer>
+
+<style>
+dialog{width:min(860px,calc(100% - 20px));max-width:none;max-height:calc(100% - 20px);padding:0;border:0;border-radius:12px;background:var(--cream);color:var(--ink);overflow:auto;overscroll-behavior:contain}
+dialog::backdrop{background:#0b1e14cc}
+dialog[open]{animation:up .25s ease-out}
+@keyframes up{from{transform:translateY(24px);opacity:0}}
+.top{background:var(--green);color:var(--cream);text-align:center;padding:22px 60px 20px}
+.xm .top{background:var(--red)}
+.top p{color:#f0cf86}.top h2{font-size:clamp(34px,7vw,46px);margin:2px 0 6px}.top .t{color:inherit;font-style:italic}
+.bar{position:sticky;top:0;height:0;z-index:2;text-align:right}
+#x{width:44px;height:44px;margin:10px;border:0;border-radius:50%;background:var(--cream);color:var(--ink);font-size:26px;line-height:1;box-shadow:0 1px 5px #0006}
+.meals{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}
+.meals section{padding:26px clamp(18px,4vw,36px)}
+.meals section+section{background:#f0e4c6}
+.meals h3{font-size:34px}.meals .n{color:var(--brass);font-style:italic;margin-bottom:12px}
+.meals ul{list-style:none;margin:0;padding:0}
+.meals li{padding:9px 0;border-top:1px solid #cfb67c}
+.meals li b{display:block;font-weight:600;line-height:1.25}
+.meals li span{display:block;font-size:17px;line-height:1.3;color:#52604f}
+.meals .star{border:0;background:var(--red);color:var(--cream);padding:14px 16px;border-radius:8px;margin-bottom:6px}
+.meals .star b{font:600 26px/1.1 "Cormorant Garamond",Georgia,serif;margin-bottom:4px}.meals .star span{color:#f6dfb4}
+.meals .star+li{border:0}
+.eve{padding:18px 22px;text-align:center;border-top:1px solid #cfb67c}.eve b{color:var(--red)}
+nav{display:flex;justify-content:space-between;gap:10px;padding:0 16px 18px}
+nav button{min-height:46px;padding:6px 18px;border:0;border-radius:23px;background:var(--green);color:var(--cream)}
+nav button:disabled{visibility:hidden}
+@media(max-width:600px){.meals{grid-template-columns:minmax(0,1fr)}}
+</style>
+<dialog id="dlg" aria-labelledby="dt">
+<div class="bar"><button id="x" aria-label="Close menu">×</button></div>
+<div id="body"></div>
+<nav><button id="prev"></button><button id="next"></button></nav>
+</dialog>
+
+<script>{
+// Each dish: [name, ingredients or how it is served, 1 = main attraction]
+const roots=['Boiled sweet potatoes and arrowroots'],saus=['Pan-fried sausages'];
+const D=[
+{id:'tue-22',day:'Tuesday 22nd December',t:'Gathering In',s:'Arrivals, hugs and a first dinner together',
+ bn:'The Kenyan Country Breakfast',b:[['Freshly prepared mandazis','Margarine and jam'],['Boiled maize','Light sprinkle of salt'],['Soft, fluffy scrambled eggs','Tomatoes, onions and coriander'],saus,roots,['Fresh tropical fruit platter','Watermelon, pineapple and bananas'],['Traditional Kenyan chai'],['Millet or uji porridge']],
+ dn:'Homestyle Chicken and Rice Feast',d:[['Fragrant spiced chicken stew','Tomatoes, garlic, ginger and coriander'],['Fluffy steamed rice'],['Creamy coconut-style ndengu stew'],['Sautéed sukuma wiki','Onions and garlic'],['Fresh kachumbari','Lemon dressing'],['Fresh seasonal fruit','For dessert']],
+ e:['Tonight','Settle in, find your rooms and gather by the fire.']},
+{id:'wed-23',day:'Wednesday 23rd December',t:'Under the Acacia',s:'Slow mornings and long conversations',
+ bn:'The Savoury Kenyan Brunch',b:[['Crispy beef or vegetable samosas','Homemade dipping sauce'],['Boiled arrowroots and sweet potatoes'],['Golden pan-fried eggs'],['Sausages','Caramelised onions'],['Buttered toast and fresh bread'],['Tropical fruit platter'],['Kenyan tea, coffee and uji']],
+ dn:'Coastal-Inspired Fish and Ugali Night',d:[['Kenyan-style coconut fish curry','Tomatoes, garlic, ginger and fresh coriander'],['Soft, freshly prepared ugali','Maize meal'],['Creamy garlic sukuma wiki'],['Lightly spiced cabbage and carrot sauté'],['Fresh kachumbari','Tomato, onion and coriander'],['Sliced pineapple and watermelon']],
+ e:['Evening','Stories around the fire: elders first, then everyone else.']},
+{id:'thu-24',day:'Thursday 24th December',t:'Christmas Eve',s:'Candlelight, carols and anticipation',
+ bn:'The Festive Traditional Breakfast',b:[['Freshly fried mandazis','A hint of cardamom'],['Boiled maize','A little butter and salt'],['Fluffy cheese-free vegetable omelettes','Tomatoes, onions and peppers'],saus,roots,['Fresh pineapple and watermelon'],['Kenyan chai and warm porridge']],
+ dn:'Christmas Eve Lamb Feast',d:[['Kenyan Garlic and Rosemary Lamb Wet Fry','Tender lamb simmered with garlic, ginger, tomatoes, onions, rosemary and freshly ground spices',1],['Soft, layered chapatis'],['Fragrant vegetable and carrot rice'],['Creamy coconut ndengu'],['Garlic-infused sukuma wiki'],['Fresh kachumbari','Lemon and coriander'],['Fresh pineapple juice or passion juice']],
+ e:['Tonight','Light the candles and sing. Bring a favourite carol or story.']},
+{id:'fri-25',day:'Friday 25th December',t:'Christmas Day',s:'The Great Christmas Feast',
+ bn:'The Grand Christmas Brunch',b:[['Golden, crispy samosas','Homemade chilli and coriander dipping sauce'],roots,['Soft scrambled eggs','Sautéed tomatoes and onions'],saus,['Buttered toast and fresh bread'],['Fresh tropical fruit platter'],['Kenyan chai, coffee and creamy uji']],
+ dn:'The Christmas Day Signature Dinner',d:[['Slow-Cooked Kenyan-Style Mutton Biryani','Tender mutton with fragrant rice, caramelised onions, garlic, ginger, cardamom, cinnamon and fresh coriander',1],['Freshly made chapatis'],['Creamy coconut stew'],['Sautéed sukuma wiki','Garlic and lemon'],['Colourful kachumbari','Tomatoes, red onions, coriander and fresh lemon'],['Roasted or sautéed seasonal vegetables'],['Fresh pineapple and watermelon platter'],['Christmas dessert: chilled tropical fruit salad','Pineapple, watermelon and mangoes']],
+ e:['Candlelight at the long table','A slower pace, with the family gathered close.']},
+{id:'sat-26',day:'Saturday 26th December',t:'Boxing Day',s:'A slow, easy day with family',
+ bn:'The Post-Christmas Kenyan Breakfast',b:[['Freshly fried mandazis'],['Boiled maize','Butter and a little salt'],['Vegetable omelettes','Onions, tomatoes and coriander'],saus,roots,['Fresh fruit selection'],['Kenyan tea and uji']],
+ dn:'The Kenyan Family Comfort Feast',d:[['Slow-simmered beef stew','Carrots, potatoes, tomatoes, garlic and herbs'],['Fluffy steamed rice'],['Freshly prepared chapatis'],['Seasoned beans or ndengu stew'],['Sautéed cabbage','Carrots'],['Sukuma wiki','Onions'],['Fresh kachumbari'],['Seasonal fruit']],
+ e:['Bonfire evening','Music, games and stories by the fire. Evenings in Kajiado turn cool, so dress warmly.']},
+{id:'sun-27',day:'Sunday 27th December',t:'Farewell Sunday',s:'A last long table before the road home',
+ bn:'The Sunday Celebration Breakfast',b:[['Crispy beef or vegetable samosas'],roots,['Golden scrambled eggs'],saus,['Toasted bread','Margarine'],['Fresh fruit platter'],['Kenyan chai, coffee and porridge']],
+ dn:'The Grand Family Pilau Finale',d:[['Fragrant Kenyan beef pilau','Caramelised onions, garlic, ginger and whole pilau spices'],['Tender chicken stew','Rich tomato and coriander sauce'],['Fresh chapatis'],['Creamy ndengu or bean stew'],['Garlic-seasoned sukuma wiki'],['Fresh kachumbari','Lemon'],['Chilled tropical fruit salad']],
+ e:['Until next Christmas','A satisfying final dinner to close the six-day Christmas celebrations.']}];
+const $=i=>document.getElementById(i),dlg=$('dlg');
+
+// Plates, drawn from above
+let seed=7;const R=(a,b)=>{seed=(seed*16807)%2147483647;return a+(b-a)*seed/2147483647};
+const spot=(cx,cy,r)=>{const a=R(0,6.283),q=r*Math.sqrt(R(0,1));return[(cx+q*Math.cos(a)).toFixed(1),(cy+q*Math.sin(a)).toFixed(1)]};
+const many=(n,cx,cy,r,f)=>Array.from({length:n},()=>f(...spot(cx,cy,r))).join('');
+const rice=(n,cx,cy,r,cs)=>many(n,cx,cy,r,(x,y)=>`<rect x="${x}" y="${y}" width="7" height="2.4" rx="1.2" fill="${cs[R(0,cs.length)|0]}" transform="rotate(${R(0,180)|0} ${x} ${y})"/>`);
+const herb=(n,cx,cy,r)=>many(n,cx,cy,r,(x,y)=>`<path d="M${x} ${y}q4-6 8 0q-4 6-8 0" fill="#3f8a45" transform="rotate(${R(0,360)|0} ${x} ${y})"/>`);
+const meat=(pts,c,h)=>pts.map(([x,y,a])=>`<g transform="translate(${x} ${y}) rotate(${a})"><path d="M-17 3C-19-12-4-15 7-12S21 2 15 10-14 16-17 3" fill="#0003" transform="translate(2 4)"/><path d="M-17 3C-19-12-4-15 7-12S21 2 15 10-14 16-17 3" fill="${c}"/><path d="M-11-3C-6-10 3-10 9-7" stroke="${h}" stroke-width="3" fill="none" stroke-linecap="round"/></g>`).join('');
+const pool=(c,d)=>`<circle cx="100" cy="100" r="62" fill="${d}"/><circle cx="99" cy="98" r="58" fill="${c}"/>`;
+const greens=(x,y)=>many(16,x,y,17,(a,b)=>`<ellipse cx="${a}" cy="${b}" rx="9" ry="4" fill="${['#2c6b38','#3f8a45','#1f5230'][R(0,3)|0]}" transform="rotate(${R(0,180)|0} ${a} ${b})"/>`);
+const ring=(n,r)=>many(n,100,100,r,(x,y)=>`<circle cx="${x}" cy="${y}" r="6" fill="none" stroke="#8a3f1c" stroke-width="2.4"/>`);
+const food=[
+()=>pool('#c9552a','#a23c1b')+`<path d="M100 38a62 62 0 0 0 0 124q-16-30 0-62t0-62" fill="#efe6cf"/>`+rice(110,70,100,32,['#fff','#fffaf0','#ddd0b0'])+meat([[126,76,10],[140,108,80],[118,132,-20]],'#d98a3d','#f3bd76')+herb(9,126,104,32),
+()=>pool('#efb84c','#d1942e')+`<circle cx="70" cy="68" r="25" fill="#0002" transform="translate(3 5)"/><circle cx="70" cy="68" r="25" fill="#fdf8ea"/><path d="M54 62a18 18 0 0 1 22-11" stroke="#fff" stroke-width="5" fill="none" stroke-linecap="round"/>`+greens(131,66)+`<g transform="rotate(-8 100 118)"><path d="M46 118C66 92 112 92 134 114L156 98Q150 118 156 138L134 122C112 144 66 144 46 118" fill="#0003" transform="translate(2 5)"/><path d="M46 118C66 92 112 92 134 114L156 98Q150 118 156 138L134 122C112 144 66 144 46 118" fill="#6f8f98"/><path d="M50 117C70 98 108 97 130 114 104 108 74 108 50 117" fill="#a9c3c7"/><circle cx="62" cy="115" r="3.6" fill="#14251f"/><path d="M76 104q8 14 0 28M92 106q7 12 0 24M107 107q6 11 0 21" stroke="#48656d" stroke-width="2.5" fill="none"/></g>`+herb(7,100,146,12),
+()=>pool('#a9491f','#7f3114')+meat([[78,78,0],[122,74,40],[70,118,-30],[108,112,15],[136,122,80],[100,144,5]],'#6e3018','#a8643c')+many(7,100,100,48,(x,y)=>`<circle cx="${x}" cy="${y}" r="5" fill="#df4a30"/>`)+`<g stroke="#2f6b43" stroke-width="3.4" stroke-linecap="round"><path d="M58 136L144 66"/>${Array.from({length:12},(_,i)=>{const x=64+i*6.6,y=131-i*5.4;return`<path d="M${x} ${y}l-3-12M${x} ${y}l12 2"/>`}).join('')}</g>`,
+()=>pool('#eeb03a','#c98822')+rice(210,100,100,55,['#fff3cf','#f7cf62','#e89a24','#fffbee'])+meat([[82,82,20],[122,92,-30],[96,126,70]],'#7a3519','#b8703f')+ring(9,46)+herb(14,100,100,48)+`<g transform="translate(134 132)" fill="#6b3d1c">${[0,45,90,135,180,225,270,315].map(a=>`<ellipse cx="0" cy="-8" rx="3" ry="8" transform="rotate(${a})"/>`).join('')}<circle r="3" fill="#d9b35f"/></g>`,
+()=>pool('#b4532a','#8a3a18')+meat([[76,86,10],[120,78,50],[112,130,-10]],'#66301b','#9c5c39')+[[100,100],[140,108],[78,124],[96,66]].map(([x,y])=>`<circle cx="${x+1}" cy="${y+3}" r="10" fill="#0003"/><circle cx="${x}" cy="${y}" r="10" fill="#f08a24"/><circle cx="${x}" cy="${y}" r="5" fill="#f9ad52"/>`).join('')+[[60,104],[134,134],[98,148],[142,86]].map(([x,y])=>`<rect x="${x-10}" y="${y-8}" width="20" height="17" rx="6" fill="#f0d588" transform="rotate(20 ${x} ${y})"/>`).join('')+herb(10,100,100,48),
+()=>pool('#a9713a','#83521f')+rice(200,100,100,55,['#d9a765','#c08945','#8d5a28','#ecc78d'])+meat([[74,92,10],[104,74,-20],[92,122,60]],'#5f2d18','#96583a')+ring(6,44)+many(11,134,122,15,(x,y)=>`<rect x="${x}" y="${y}" width="9" height="8" rx="2.5" fill="${['#e0452f','#c9315a','#f4ece0'][R(0,3)|0]}"/>`)+herb(8,130,118,20)];
+document.querySelectorAll('#days svg').forEach((s,i)=>s.innerHTML=`<ellipse cx="103" cy="108" rx="91" ry="89" fill="#0003"/><circle cx="100" cy="100" r="90" fill="#fffdf6"/><circle cx="100" cy="100" r="84" fill="none" stroke="#c39c48" stroke-width="2.5"/><circle cx="100" cy="100" r="68" fill="#e6dcc3"/>${food[i]()}`);
+
+// Pine and holly corner
+{let g='';for(const[a,n]of[[14,17],[40,15],[72,13]]){g+=`<g transform="rotate(${a})" stroke="#6fa384" stroke-width="2.2" stroke-linecap="round"><path d="M0 0H${n*10}"/>`;for(let i=1;i<n;i++)g+=`<path d="M${i*10} 0l13-${20-i*.7}M${i*10} 0l13 ${20-i*.7}"/>`;g+='</g>'}
+const leaf='M0 0Q8-14 18-10 22-22 34-15 42-24 50-13 60-14 68 0 60 14 50 13 42 24 34 15 22 22 18 10 8 14 0 0';
+for(const a of[2,46,88])g+=`<g transform="translate(34 30) rotate(${a})"><path d="${leaf}" fill="#a5cdb0"/><path d="M0 0H62" stroke="#4c8262" stroke-width="2"/></g>`;
+for(const[x,y]of[[34,28],[48,34],[36,44]])g+=`<circle cx="${x}" cy="${y}" r="8.5" fill="#b32440"/><circle cx="${x-3}" cy="${y-3}" r="2.4" fill="#f3b6bd"/>`;
+$('sp').innerHTML=g}
+
+const li=([n,w,m])=>`<li${m?' class="star"':''}><b>${n}</b>${w?`<span>${w}</span>`:''}</li>`;
+let cur=-1;
+const show=i=>{cur=i;const d=D[i];
+ dlg.className=d.id==='fri-25'?'xm':'';
+ $('body').innerHTML=`<div class="top"><p>${d.day}</p><h2 id="dt">${d.t}</h2><p class="t">${d.s}</p></div><div class="meals"><section><h3>Brunch</h3><p class="n">${d.bn}</p><ul>${d.b.map(li).join('')}</ul></section><section><h3>Dinner</h3><p class="n">${d.dn}</p><ul>${d.d.map(li).join('')}</ul></section></div><p class="eve"><b>${d.e[0]}</b><br>${d.e[1]}</p>`;
+ const p=D[i-1],n=D[i+1];$('prev').disabled=!p;$('next').disabled=!n;
+ $('prev').textContent=p?'‹ '+p.day.split(' ')[0]:'';$('next').textContent=n?n.day.split(' ')[0]+' ›':'';
+ if(!dlg.open)dlg.showModal();dlg.scrollTop=0};
+const route=()=>{const i=D.findIndex(d=>'#'+d.id===location.hash);if(i>=0){if(i!==cur||!dlg.open)show(i)}else if(dlg.open)dlg.close()};
+const go=i=>{show(i);try{location.hash=D[i].id}catch{}};
+document.querySelectorAll('#days button').forEach((b,i)=>b.onclick=()=>go(i));
+$('prev').onclick=()=>go(cur-1);$('next').onclick=()=>go(cur+1);$('x').onclick=()=>dlg.close();
+dlg.addEventListener('click',e=>{if(e.target===dlg)dlg.close()});
+dlg.addEventListener('close',()=>{if(location.hash)try{location.hash=''}catch{}});
+dlg.addEventListener('keydown',e=>{if(e.key==='ArrowLeft'&&cur>0)go(cur-1);if(e.key==='ArrowRight'&&cur<5)go(cur+1)});
+addEventListener('hashchange',route);
+
+const mark=()=>{const t=new Date(),i=t.getFullYear()===2026&&t.getMonth()===11?t.getDate()-22:-1;
+ document.querySelectorAll('#days button').forEach((b,k)=>b.classList.toggle('today',k===i));
+ $('now').hidden=!D[i];$('now').onclick=()=>go(i)};
+mark();document.addEventListener('visibilitychange',mark);route();
+}</script>
+</body></html>
